@@ -1,0 +1,7 @@
+{
+  "name": "GeoClima AI",
+  "description": "An elegant web application that provides detailed information about your current location, including local weather, a map view, and an AI-generated city description, using your browser's location.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
